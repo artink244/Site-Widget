@@ -1,0 +1,39 @@
+body{
+    background-color: #eaebd9;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #44528b;
+    text-align: center;
+}
+
+h1:HOVER {
+    animation: color-change 3s infinite;
+}
+p {
+    color: #797979;
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+h2 {
+    color: #44528b;
+    margin-top: 40px;
+}   
+
+li {
+    color: #797979;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+@keyframes color-change {
+  0%   { color: #eaebd9}
+  100% { color: #44528b; }
+}
